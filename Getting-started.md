@@ -1,5 +1,5 @@
 ## Getting started
-1. Clone this repo and `pip install pyomyo`
+1. Clone this repo and run ``pip install -r requirements.txt``
 2. Install OpenGloves on Steam
 3. Opt into the Named Pipe Beta
 4. Open OpenGloves and change the Communication Method to NamedPipe, make sure to enable OpenGloves for the hand you want to control with the Myo. 
