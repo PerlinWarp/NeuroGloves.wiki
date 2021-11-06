@@ -1,7 +1,8 @@
 ## Getting started
 This tutorial builds upon the [pyomyo Getting started tutorial](https://github.com/PerlinWarp/pyomyo/wiki/Getting-started), I recommend following it to play the Chrome Dino Game with the Myo first.
   
-1. Clone this repo and run ``pip install -r requirements.txt``
+0. Clone this repo and run ``pip install -r requirements.txt``
+1. Clone [pyomyo](https://github.com/PerlinWarp/pyomyo) locally, and use `pip uninstall pyomyo` then `pip install .` to install the developer version of pyomyo.
 2. Install [OpenGloves](https://store.steampowered.com/app/1574050/OpenGloves/) on Steam. OpenGloves overrides SteamVR inputs, so remember to disable it when you want to use your normal controllers. 
 3. Opt into the Open Gloves Beta (Steam, Library, Open Gloves Properties, Enable beta)
 4. Open OpenGloves and change the Communication Method to NamedPipe, make sure to enable OpenGloves for the hand you want to control with the Myo. (If using the left, you may have to change the pipe in code from right to left.)
