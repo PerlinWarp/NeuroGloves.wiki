@@ -1,14 +1,18 @@
 ## Getting started
+This tutorial builds upon the [pyomyo Getting started tutorial](https://github.com/PerlinWarp/pyomyo/wiki/Getting-started), I recommend following it to play the Chrome Dino Game with the Myo first.
+  
 1. Clone this repo and run ``pip install -r requirements.txt``
-2. Install OpenGloves on Steam
+2. Install [OpenGloves](https://store.steampowered.com/app/1574050/OpenGloves/) on Steam. OpenGloves overrides SteamVR inputs, so remember to disable it when you want to use your normal controllers. 
 3. Opt into the Open Gloves Beta (Steam, Library, Open Gloves Properties, Enable beta)
 4. Open OpenGloves and change the Communication Method to NamedPipe, make sure to enable OpenGloves for the hand you want to control with the Myo. (If using the left, you may have to change the pipe in code from right to left.)
 5. Start SteamVR and a game with finger tracking support such as Half Life Alyx. Make sure Myo Connect is not open and your dongle is plugged in.
 6. Put your Myo on and let it warm up.
-7. Confirm OpenGloves is getting the data using: `python opengloves_tester.py`
-8. To try proportional grasp control run: `python predictor_grasp.py`
-9. To try a finger classifier run: `python predictor_basic.py`
-  
+7. Confirm OpenGloves is getting the data using`python opengloves_tester.py` which allows you control SteamVR hands using a GUI.
+8. To try proportional grasp control run: `python predictor_grasp.py` which closes your hand depending on values from the Myo.
+9. To try a finger classifier run: `python predictor_basic.py`.
+
+Feel free to ask for further help in the Discord [here](https://discord.com/invite/mG58PVyk83).  
+
 ## OpenGloves info:  
 For more info see the [OpenGloves wiki](https://github.com/LucidVR/opengloves-driver/wiki/Configuring-the-Driver).
   
