@@ -26,4 +26,5 @@ SteamVR will prefer the locally installed version.
 In the openvr.paths file (``C:\Users\<user>\AppData\Local\openvr\openvrpaths.vrpath``, see [opengloves/building.md](https://github.com/LucidVR/opengloves-driver/blob/develop/BUILDING.md)) index in the driver array matters, so it'll prefer smaller indexes if you have two of the same driver name.
   
 ## Debugging  
+Triple check you are still enrolled in the OpenGloves beta channel in Steam and that you have named pipe selected as the communication method, especially after any updates to OpenGloves.  
 Always check the SteamVR developer console. It will launch in a web browser and log any errors that OpenGloves throws.  
