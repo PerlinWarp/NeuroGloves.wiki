@@ -11,7 +11,20 @@ This tutorial builds upon the [pyomyo Getting started tutorial](https://github.c
 7. Confirm OpenGloves is getting the data using`python opengloves_tester.py` which allows you control SteamVR hands using a GUI.
 8. To try proportional grasp control run: `python predictor_grasp.py` which closes your hand depending on values from the Myo.
 9. To try a finger classifier run: `python predictor_basic.py`.
-
+<p align="center">
+<img src="https://media4.giphy.com/media/l8iIc79NucgFvLwR5B/giphy.gif?cid=790b7611c0040402f8e03c156b8b9df4e1b9b2c5e80b2e2b&rid=giphy.gif&ct=g" alt="SteamVR finger tracking" width="800"/>
+</p>
+  
+The video above shows quick training of a finger classifier model using `predictor_basic.py`. Each number key on the keyboard corresponds to both a class and a finger. So resting the hand and pressing 0 will label incoming EMG data of a resting hand as resting. The pose handler takes in the predicted class number and then sends the appropriate signal to SteamVR.  
+`predictor_basic.py` assumes the mapping:   
+Class 0 - Rest  
+Class 1 - Thumb curl  
+Class 2 - Index curl  
+Class 3 - Middle curl  
+Class 4 - Ring curl  
+Class 5 - Pinky curl  
+Class 6 - Close fist  
+  
 Feel free to ask for further help in the Discord [here](https://discord.com/invite/mG58PVyk83).  
 
 ## OpenGloves info:  
