@@ -1,5 +1,7 @@
 ## Debugging  
 
+NeuroGloves is built ontop of [pyomyo](https://github.com/PerlinWarp/pyomyo/), you may want to check the [pyomyo troubleshooting page](https://github.com/PerlinWarp/pyomyo/wiki/Common-Problems).
+
 ### OpenGloves
 Triple check you are using a version of OpenGloves above v0.4.2 on Steam and that you have named pipe selected as the communication method, especially after any updates to OpenGloves.   
 Occasionally changes will happen to the NamedPipe interface that OpenGloves offers, thankfully Dan provided a secret branch on Steam that is confirmed to work with [this commit](https://github.com/PerlinWarp/NeuroGloves/commit/25668a561edb71faed7f5bccb9a884780e556412). If you type the password ``neuroglovesarecool`` into the betas tab in opengloves it'll opt you into the ``lock_in`` branch.   
